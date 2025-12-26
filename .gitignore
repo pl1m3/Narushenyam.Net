@@ -1,0 +1,33 @@
+# Игнорируем node_modules
+node_modules/
+
+# Игнорируем .env (пароли, ключи)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Логи
+logs
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs (если будете собирать)
+dist/
+build/
+
+# Git
+.git/
+
+# Lock файлы
+package-lock.json
+yarn.lock

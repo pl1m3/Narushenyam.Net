@@ -1,0 +1,164 @@
+#forms {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#avt,
+#reg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#reg,
+#personalAccount {
+    display: none;
+}
+
+#carNumberCont{
+    display: flex;
+    flex-direction: column;
+} 
+
+
+#avt,
+#reg,
+#newApplication {
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    max-width: 600px;
+    width: 100%;
+    margin-bottom: 32px;
+}
+
+#carNumberCont,
+#textAplicationCont {
+    margin-bottom: 20px;
+}
+
+#carNumberCont label,
+#textAplicationCont label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+#carNumberCont input,
+#textAplicationCont textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #fafafa;
+    /* transition: all 0.2s ease; */
+    box-sizing: border-box;
+}
+
+
+#textAplicationCont textarea {
+    min-height: 120px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+#applicationBtn {
+    width: 100%;
+    padding: 14px;
+    background-color: #2788ae;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    margin-top: 8px;
+}
+
+#loginCont,
+#passwordCont,
+#fioCont,
+#telCont,
+#emailCont {
+    display: flex;
+    flex-direction: column;
+}
+
+#avt input,
+#reg input {
+    width: 100%;
+    padding: 5px 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #fafafa;
+    box-sizing: border-box;
+}
+
+#reg button,
+#avt button {
+    width: 30%;
+    padding: 8px;
+    background-color: #2788ae;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    margin-top: 8px;
+}
+
+#personalAccount {
+    flex-direction: column;
+}
+
+
+#applications {
+    width: 100%;
+    max-width: 600px;
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#applications h3 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 20px;
+    color: #000000;
+    font-weight: 600;
+}
+
+
+.applicationItem {
+    padding: 16px 0;
+    border-bottom: 1px solid #bcbcbc;
+}
+
+
+.applicationItem strong {
+    color: #000000;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.applicationItem span {
+    font-weight: 800;
+    font-size: 14px;
+}
+
+
+.applicationItem p {
+    margin: 5px 0 0;
+}
